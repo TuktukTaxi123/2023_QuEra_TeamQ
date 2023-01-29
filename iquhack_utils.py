@@ -218,6 +218,8 @@ def generate_test_program(Nx,Ny,lattice_spacing=6.5e-6):
     from quera_ahs_utils.drive import get_drive
 
 
+import utils.transport
+import utils.session
     register = AtomArrangement()
     for ix in range(Nx):
         for iy in range(Ny):
